@@ -20,7 +20,13 @@ Your assistant signs locally with the bundled scripts (typed signature or a sign
 
 ## Install
 
-Copy the whole skill folder (SKILL.md, scripts/, references/, requirements.txt) into your assistant's skills directory:
+**Fastest — the skills CLI (tested, works with Claude Code, Codex, Cursor and 40+ agents):**
+
+```bash
+npx skills add shanstud/document-signer-skill
+```
+
+**Or manually** — copy the whole skill folder (SKILL.md, scripts/, references/, requirements.txt) into your assistant's skills directory:
 
 ```bash
 # Muse (personal)
