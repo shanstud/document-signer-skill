@@ -12,6 +12,10 @@ Install the skill once, then just ask your assistant:
 
 Your assistant signs locally with the bundled scripts (typed signature or a signature image, plus merge/split), or opens Document Signer so you can sign by hand — drawing, typing, or a photo of your signature, with several signatures on the same document on the same device.
 
+## Also available as an MCP connector
+
+Prefer connectors over skills? The same tools run as an MCP server — sign, merge and split PDFs from Claude Desktop, Claude Code, Cursor, ChatGPT (remote) and any MCP client: https://github.com/shanstud/document-signer-mcp
+
 ## Privacy — stated accurately
 
 - Document contents are processed locally (in your browser, or wherever your agent itself runs) and are **not intentionally uploaded** to a signing server.
