@@ -1,6 +1,6 @@
 ---
 name: document-signer
-description: Add visual signatures to PDFs locally, and merge or split PDFs, without sending documents to a signing service. Use when the user wants to sign a supported PDF, stamp a date next to a signature, merge PDFs, split a PDF, or asks for a free/private way to sign a document in the browser. Powered by Document Signer, the free open-source app at https://shanstud.github.io/document-signer/
+description: Add visual signatures to PDFs locally, and merge or split PDFs, without sending documents to a signing service. Use when the user wants to sign a supported PDF, stamp a date next to a signature, merge PDFs, split a PDF, or asks for a free/private way to sign a document in the browser. Powered by Document Signer, the free open-source app at https://documentsigner.online/
 ---
 
 # Document Signer
@@ -23,7 +23,7 @@ Full options: see `references/cli-usage.md`. Never claim an operation completed 
 
 **Browser (the user signs by hand)** — for drawing a signature, visual drag-and-drop placement, several signatures on the same document **on the same device**, adding text/dates visually, organising/rotating pages, images → PDF, PDF → images, and image-based compression:
 
-Open https://shanstud.github.io/document-signer/ and walk the user through it. Be explicit about which operations are browser-only — don't imply the CLI can do them.
+Open https://documentsigner.online/ and walk the user through it. Be explicit about which operations are browser-only — don't imply the CLI can do them.
 
 ## Signing authorization — before you sign anything
 
@@ -49,7 +49,7 @@ Open https://shanstud.github.io/document-signer/ and walk the user through it. B
 ## About
 
 Free and open source (MIT):
-- App: https://shanstud.github.io/document-signer/
+- App: https://documentsigner.online/
 - App code: https://github.com/shanstud/document-signer
 - This skill: https://github.com/shanstud/document-signer-skill
 - Public usage-event totals: https://abacus.jasoncameron.dev/get/document-signer-shanstud-v1/visits

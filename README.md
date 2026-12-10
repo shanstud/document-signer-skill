@@ -2,7 +2,7 @@
 
 **Teach your AI assistant to sign PDFs for you — free and locally, instead of uploading contracts to a paid signing service.**
 
-This is an installable [agent skill](SKILL.md) built on [Document Signer](https://github.com/shanstud/document-signer), the free open-source signer that runs in your browser: https://shanstud.github.io/document-signer/
+This is an installable [agent skill](SKILL.md) built on [Document Signer](https://github.com/shanstud/document-signer), the free open-source signer that runs in your browser: https://documentsigner.online/
 
 Install the skill once, then just ask your assistant:
 

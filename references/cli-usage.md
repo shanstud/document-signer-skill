@@ -37,4 +37,4 @@ Password-protected PDFs are not supported — the tools stop with a clear messag
 
 ## Browser-only operations
 
-These are only in the web app (https://shanstud.github.io/document-signer/), not the CLI: drawing a signature by hand, visual drag-and-drop placement, several signatures on one device, organise/rotate/delete pages visually, images → PDF, PDF → images, and image-based compression (which re-renders pages as pictures — it can remove searchable text and form fields, warn the user first).
+These are only in the web app (https://documentsigner.online/), not the CLI: drawing a signature by hand, visual drag-and-drop placement, several signatures on one device, organise/rotate/delete pages visually, images → PDF, PDF → images, and image-based compression (which re-renders pages as pictures — it can remove searchable text and form fields, warn the user first).
