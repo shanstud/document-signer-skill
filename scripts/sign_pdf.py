@@ -4,7 +4,7 @@
 Places a signature onto a PDF page and writes a new PDF. Nothing is
 uploaded anywhere: this runs entirely on your own machine, the same
 privacy promise as the Document Signer web app
-(https://shanstud.github.io/document-signer/).
+(https://documentsigner.online/).
 
 Signature sources (pick one):
   --signature-image sig.png   an image of a handwritten signature
